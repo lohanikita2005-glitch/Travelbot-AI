@@ -1,0 +1,4 @@
+project_id = "bnptaivtohzmabyckcgv"
+
+[functions.generate-trip]
+verify_jwt = true
